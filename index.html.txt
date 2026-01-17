@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitline Health Club | Mohan Bigha, Dehri</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-black text-white font-sans">
+
+    <nav class="p-5 flex justify-between items-center bg-zinc-900 sticky top-0 z-50 border-b border-orange-600/30">
+        <h1 class="text-xl md:text-2xl font-black italic text-orange-500 uppercase tracking-tighter">Fitline Health Club</h1>
+        <a href="https://wa.me/919693807289?text=Hi! Mujhe Fitline Health Club join karna hai. Details share karein." 
+           target="_blank" 
+           class="bg-orange-600 px-5 py-2 rounded-full font-bold text-sm hover:bg-orange-700 transition shadow-lg shadow-orange-600/20">
+           JOIN NOW
+        </a>
+    </nav>
+
+    <header class="relative h-[60vh] flex items-center justify-center text-center bg-cover bg-center" 
+            style="background-image: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1540497077202-7c8a3999166f?q=80&w=1470&auto=format&fit=crop');">
+        <div class="px-4">
+            <h2 class="text-4xl md:text-7xl font-black uppercase mb-4 tracking-tight">FITLINE <span class="text-orange-500 italic">HEALTH CLUB</span></h2>
+            <p class="text-lg md:text-xl text-gray-300 mb-8 max-w-2xl mx-auto font-medium">Mohan Bigha ka sabse behtareen fitness center.</p>
+            <a href="https://wa.me/919693807289?text=I want to book a Free Trial at Fitline Health Club!" 
+               target="_blank" 
+               class="bg-orange-600 text-white px-8 py-4 rounded-xl font-black text-lg hover:scale-105 transition inline-block shadow-xl">
+               START TODAY
+            </a>
+        </div>
+    </header>
+
+    <section class="py-20 px-6 bg-zinc-950">
+        <div class="max-w-md mx-auto">
+            <h3 class="text-3xl font-black text-center mb-12 italic uppercase tracking-widest">Membership Plan</h3>
+            <div class="bg-zinc-900 p-10 rounded-[2.5rem] border-2 border-orange-500 shadow-2xl shadow-orange-500/10 text-center">
+                <h5 class="text-2xl font-bold mb-2">Monthly Basic</h5>
+                <p class="text-6xl font-black text-orange-500 mb-6">₹500<span class="text-sm text-gray-500 italic">/month</span></p>
+                <ul class="mb-10 space-y-4 text-gray-300 text-left">
+                    <li class="flex items-center gap-3">✅ Full Gym Access</li>
+                    <li class="flex items-center gap-3">✅ Trainer Guidance</li>
+                    <li class="flex items-center gap-3">✅ Advanced Machines</li>
+                </ul>
+                <a href="https://wa.me/919693807289?text=Hi, I am interested in the ₹500 Monthly Basic Plan." 
+                   target="_blank" 
+                   class="w-full block text-center py-4 bg-orange-600 text-white rounded-2xl font-black hover:bg-orange-700 transition shadow-lg">
+                   JOIN FOR ₹500
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 max-w-7xl mx-auto text-center border-t border-zinc-900">
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-zinc-900/50 p-8 rounded-3xl border border-zinc-800">
+                <h4 class="text-xl font-bold mb-2">Modern Machines</h4>
+                <p class="text-gray-400">Sabhi body parts ke liye updated equipments available hain.</p>
+            </div>
+            <div class="bg-zinc-900/50 p-8 rounded-3xl border border-zinc-800">
+                <h4 class="text-xl font-bold mb-2">Cardio Zone</h4>
+                <p class="text-gray-400">Weight loss aur stamina ke liye best area.</p>
+            </div>
+            <div class="bg-zinc-900/50 p-8 rounded-3xl border border-zinc-800">
+                <h4 class="text-xl font-bold mb-2">Expert Coaching</h4>
+                <p class="text-gray-400">Behtar guidance aur safety ke saath workout karein.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-16 px-6 bg-black text-center border-t border-zinc-900">
+        <h4 class="text-2xl font-black text-orange-500 mb-6 italic uppercase">Fitline Health Club</h4>
+        <div class="max-w-md mx-auto space-y-4 text-gray-400">
+            <p>📍 Mohan Bigha, near GT road, Gandhi Nagar, Dehri, Bihar 821305</p>
+            <p>📞 WhatsApp: <span class="text-white font-bold">+91 96938 07289</span></p>
+            <p class="text-xs pt-8 opacity-40">© 2026 Fitline Health Club.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
